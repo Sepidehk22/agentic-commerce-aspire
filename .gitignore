@@ -1,0 +1,88 @@
+# =========================
+# .NET
+# =========================
+
+bin/
+obj/
+
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# =========================
+# Visual Studio
+# =========================
+
+.vs/
+
+# =========================
+# VS Code
+# =========================
+
+.vscode/
+
+# =========================
+# Build output
+# =========================
+
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+artifacts/
+
+# =========================
+# Test results
+# =========================
+
+TestResults/
+*.trx
+coverage/
+coverage.*
+
+# =========================
+# NuGet
+# =========================
+
+*.nupkg
+*.snupkg
+packages/
+
+# =========================
+# Secrets / environment
+# =========================
+
+.env
+.env.*
+secrets.json
+
+appsettings.Development.local.json
+appsettings.Local.json
+
+# =========================
+# Logs
+# =========================
+
+*.log
+logs/
+
+# =========================
+# Aspire / local state
+# =========================
+
+.aspire/
+
+# =========================
+# OS generated files
+# =========================
+
+.DS_Store
+Thumbs.db
+
+# =========================
+# Temporary files
+# =========================
+
+*.tmp
+*.temp
